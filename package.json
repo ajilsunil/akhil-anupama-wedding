@@ -1,4 +1,5 @@
-﻿{
+
+{
   "name": "akhil-weds-anupama",
   "version": "1.0.0",
   "description": "Akhil & Anupama Wedding Invitation Website",
@@ -6,10 +7,13 @@
   "scripts": {
     "start": "node server.js"
   },
-  "keywords": ["wedding", "invitation", "gsap", "css-animations", "canvas-particles"],
+  "keywords": [
+    "wedding",
+    "invitation",
+    "gsap",
+    "css-animations",
+    "canvas-particles"
+  ],
   "author": "",
   "license": "MIT"
 }
-
-
-
