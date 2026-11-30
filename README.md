@@ -1,7 +1,5 @@
 ﻿# Akhil & Anupama | Wedding Invitation
 
-An exact, faithful, high-craft reproduction of the wedding invitation website [athulraj-weds-anupama.netlify.app](https://athulraj-weds-anupama.netlify.app/).
-
 ## Features & Craftsmanship
 
 1. **Initial Rendering & Intro Sequence**
